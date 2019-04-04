@@ -10,7 +10,7 @@
 ### Nästa gång ska jag arbeta på er-diagramen och få de att färdiga. Sedan skall jag förhoppningsvis börja programmera min sida. 
 
 
-# 21/03/19
+# 28/03/19
 
 ## **Vad har du gjort?**
 ### Jag har arbetat med att konfigurera databasen för att fungera för min projektform som är ett forum.
@@ -20,3 +20,15 @@
 
 ## **Vad ska jag göra nästa gång?**
 ### Nästa gång skall jag börja omstrukturera koden för att vara effektivare samt börja arbeta på sidan och de olika funktionerna samt aspekterna av sidan.
+
+
+# 04/04/19
+
+## **Vad har du gjort?**
+### Jag har idag arbetat med att skriva på min projektplan, börjat komma igång med att implementera MVC i min kodstruktur samt färdigställt mitt er-diagram. 
+
+## **Vilka problem hade jag?**
+### Det enda problemet jag hade i dag var att förstå hur mitt er-diagram skulle se ut, annars stötte jag inte på några större problem.
+
+## **Vad ska jag göra nästa gång?**
+### Nästa gång skall jag arbeta vidare med att strukturera upp min kod enligt MVC-standarden samt jobba vidare på min projektplan. 
