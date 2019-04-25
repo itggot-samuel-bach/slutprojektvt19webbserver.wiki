@@ -1,46 +1,46 @@
-# 21/03/19
+# 21/03/19#
 
-## **Vad har du gjort?**
+## **Vad har du gjort?**##
 Jag har arbetat med att komma på ett bra projekt och sedan gjort sekvensdiagram för det.
 
-## **Vilka problem hade jag?**
+## **Vilka problem hade jag?**##
  Jag hade problem med att få sekvensdiagram som jag ville då jag inte var helt säker på hur sidan först skulle se ut
 
-## **Vad ska jag göra nästa gång?**
+## **Vad ska jag göra nästa gång?**##
  Nästa gång ska jag arbeta på er-diagramen och få de att färdiga. Sedan skall jag förhoppningsvis börja programmera min sida. 
 
 
-# 28/03/19
+# 28/03/19#
 
-## **Vad har du gjort?**
+## **Vad har du gjort?**##
  Jag har arbetat med att konfigurera databasen för att fungera för min projektform som är ett forum.
 
-## **Vilka problem hade jag?**
+## **Vilka problem hade jag?**##
  Jag hade problem med att komma på hur jag skulle sätta ihop databasen för att den skulle fungera för mitt projekt.
 
-## **Vad ska jag göra nästa gång?**
+## **Vad ska jag göra nästa gång?**##
  Nästa gång skall jag börja omstrukturera koden för att vara effektivare samt börja arbeta på sidan och de olika funktionerna samt aspekterna av sidan.
 
 
-# 04/04/19
+# 04/04/19#
 
-## **Vad har du gjort?**
+## **Vad har du gjort?**##
 Jag har idag arbetat med att skriva på min projektplan, börjat komma igång med att implementera MVC i min kodstruktur samt färdigställt mitt er-diagram. 
 
-## **Vilka problem hade jag?**
+## **Vilka problem hade jag?**##
 Det enda problemet jag hade i dag var att förstå hur mitt er-diagram skulle se ut, annars stötte jag inte på några större problem.
 
-## **Vad ska jag göra nästa gång?**
+## **Vad ska jag göra nästa gång?**##
  Nästa gång skall jag arbeta vidare med att strukturera upp min kod enligt MVC-standarden samt jobba vidare på min projektplan. 
 
 
-# 25/04/19
+# 25/04/19#
 
-## **Vad har du gjort?**
+## **Vad har du gjort?**##
 Idag har jag arbetat med att få min post funktion att fungera med tags samt börjat arbete på forums
 
-## **Vilka problem hade jag?**
+## **Vilka problem hade jag?**##
 Det jag jobbade med samarbetade inte speciellt bra.
 
-## **Vad ska jag göra nästa gång?**
+## **Vad ska jag göra nästa gång?**##
 Nästa gång skall jag jobba vidare med min forum-del av sidan och försöka göra om allt till en mvc struktur.
