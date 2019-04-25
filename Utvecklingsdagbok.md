@@ -10,7 +10,7 @@ Jag har arbetat med att komma på ett bra projekt och sedan gjort sekvensdiagram
  Nästa gång ska jag arbeta på er-diagramen och få de att färdiga. Sedan skall jag förhoppningsvis börja programmera min sida. 
 
 
-# 28/03/19#
+# 28/03/19
 
 ## **Vad har du gjort?**
  Jag har arbetat med att konfigurera databasen för att fungera för min projektform som är ett forum.
