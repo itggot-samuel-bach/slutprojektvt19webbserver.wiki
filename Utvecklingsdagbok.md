@@ -1,6 +1,6 @@
 # 21/03/19#
 
-## **Vad har du gjort?**##
+## **Vad har du gjort?**
 Jag har arbetat med att komma på ett bra projekt och sedan gjort sekvensdiagram för det.
 
 ## **Vilka problem hade jag?**##
