@@ -22,7 +22,7 @@ Jag har arbetat med att komma på ett bra projekt och sedan gjort sekvensdiagram
  Nästa gång skall jag börja omstrukturera koden för att vara effektivare samt börja arbeta på sidan och de olika funktionerna samt aspekterna av sidan.
 
 
-# 04/04/19#
+# 04/04/19
 
 ## **Vad har du gjort?**
 Jag har idag arbetat med att skriva på min projektplan, börjat komma igång med att implementera MVC i min kodstruktur samt färdigställt mitt er-diagram. 
