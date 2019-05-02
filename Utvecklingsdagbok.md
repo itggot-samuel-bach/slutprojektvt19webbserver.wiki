@@ -44,3 +44,15 @@ Det jag jobbade med samarbetade inte speciellt bra.
 
 ## **Vad ska jag göra nästa gång?**
 Nästa gång skall jag jobba vidare med min forum-del av sidan och försöka göra om allt till en mvc struktur.
+
+
+# 02/05/19
+
+## **Vad har du gjort?**
+Idag har jag arbetat på att göra om min sida till en MVC struktur samt börjat arbeta på comments och förbättrat edit funktionen.
+
+## **Vilka problem hade jag?**
+Edit funktionen var lite svårare än jag trodde att fixa. 
+
+## **Vad ska jag göra nästa gång?**
+Nästa gång ska jag börja göra färdigt min sida och förhoppningsvis komma långt på det. Detta blir dock på privat tid.
