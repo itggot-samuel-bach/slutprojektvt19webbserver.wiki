@@ -56,3 +56,15 @@ Edit funktionen var lite svårare än jag trodde att fixa.
 
 ## **Vad ska jag göra nästa gång?**
 Nästa gång ska jag börja göra färdigt min sida och förhoppningsvis komma långt på det. Detta blir dock på privat tid.
+
+
+# 03/05/19
+
+## **Vad har du gjort?**
+Idag har jag arbetat med att färdigställa min sida inför verisionen ett. Jag har idag lyckats med detta och är nöjd med mitt resultat. 
+
+## **Vilka problem hade jag?**
+Att implementera att posts har flera tags var det största hindret för mig då jag kände att detta var väldigt svårt att implementera samt det fick mig också att skriva om en del av min tidigare kod för att den skulle anpassas för den nya koden och funktionen.
+
+## **Vad ska jag göra nästa gång?**
+Nästa gång blir eventuella förbättringar på min sida ifall sådana skulle upptäckas. 
