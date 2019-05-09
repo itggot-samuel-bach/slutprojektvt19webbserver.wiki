@@ -68,3 +68,14 @@ Att implementera att posts har flera tags var det största hindret för mig då 
 
 ## **Vad ska jag göra nästa gång?**
 Nästa gång blir eventuella förbättringar på min sida ifall sådana skulle upptäckas. 
+
+# 09/05/19
+
+## **Vad har du gjort?**
+Idag har jag jobbat med att börja kommentera min kod.
+
+## **Vilka problem hade jag?**
+De problemen jag hade var att förstå hur syntaxen för kommenteringen av kod fungerade
+
+## **Vad ska jag göra nästa gång?**
+Fortsätta med det jag gjorde idag samt implementera modules i min kod.
