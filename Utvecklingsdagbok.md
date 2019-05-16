@@ -79,3 +79,15 @@ De problemen jag hade var att förstå hur syntaxen för kommenteringen av kod f
 
 ## **Vad ska jag göra nästa gång?**
 Fortsätta med det jag gjorde idag samt implementera modules i min kod.
+
+
+# 16/05/19
+
+## **Vad har du gjort?**
+Idag har jag arbetat med att förbättra min validering av flertalet funktioner på sidan.
+
+## **Vilka problem hade jag?**
+Att förstå exakt hur jag skulle implementera dessa former av validering. 
+
+## **Vad ska jag göra nästa gång?**
+Forsätta med att implementera validering på min sida och sedan fixa error-meddelanden. 
