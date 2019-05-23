@@ -91,3 +91,14 @@ Att förstå exakt hur jag skulle implementera dessa former av validering.
 
 ## **Vad ska jag göra nästa gång?**
 Forsätta med att implementera validering på min sida och sedan fixa error-meddelanden. 
+
+# 23/05/19
+
+## **Vad har du gjort?**
+Idag har jag jobbat med att fixa många funktioner som hade syntax och funktionsfel. Jag har även nästan färdigställt min validering av sidan. 
+
+## **Vilka problem hade jag?**
+Att få validering att fungera då det är en komplicerad och stor process att göra det på ett bra och välfungerande sätt.
+
+## **Vad ska jag göra nästa gång?**
+Nästa gång ska jag göra klart allt på min checklist varav valdiering är inkluderat. Övriga problem som möjligen uppstår skall jag isåfall också fixa. 
