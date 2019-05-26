@@ -102,3 +102,14 @@ Att få validering att fungera då det är en komplicerad och stor process att g
 
 ## **Vad ska jag göra nästa gång?**
 Nästa gång ska jag göra klart allt på min checklist varav valdiering är inkluderat. Övriga problem som möjligen uppstår skall jag isåfall också fixa. 
+
+# 26/05/19
+
+## **Vad har du gjort?**
+Idag har jag färdigställt alla mina funktionter, rett ut buggar och färdigjort all dokumentation kring sidan. Jag har bland annat lagt till yardoc där jag har dokumenterat all kod. Jag har också lagt till och justerat redan tillgängliga funktioner.
+
+## **Vilka problem hade jag?**
+Att dokumentera med yardoc då jag hade hundratals rader med kod och över 20 funktioner att dokumentera individuellt.
+
+## **Vad ska jag göra nästa gång?**
+Detta var sista gången jag arbetade på detta projektet. Det kommer inte att bli en nästa gång utan detta är den sista och sltutgiltliga verisionen av projektet. 
